@@ -21,7 +21,7 @@ I am interested in one central question:
 - **[Kairos](https://github.com/Dar-rius/Kairos)**  
   A research project studying a dual-system architecture inspired by System 1 / System 2, combined with a PPO variant using auxiliary predictive objectives, for decision-making in partially observable and noisy financial environments.
 
-- **[zeroRL](https://github.com/Dar-rius/zeroRL)**  
+- **[zeroRL](https://github.com/zeroLabss/zeroRL)**  
   A reinforcement learning framework for building explicit, modular, and researcher-controlled training pipelines.
 
 ## Research Interests
